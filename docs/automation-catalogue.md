@@ -1,3 +1,7 @@
+# DARKSTAR-USB-01 automation catalogue
+
+Original scripts, launchers and historical rollback copies. COC filenames remain intentional runtime identifiers. The list is not a claim of current execution acceptance; see [validation](validation.md).
+
 - [COC-Connectivity-Diagnostics.ps1](../Scripts/Network/COC-Connectivity-Diagnostics.ps1)
 - [COC-DHCP-Diagnostics.ps1](../Scripts/Network/COC-DHCP-Diagnostics.ps1)
 - [COC-DNS-Diagnostics.ps1](../Scripts/Network/COC-DNS-Diagnostics.ps1)
