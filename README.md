@@ -28,7 +28,7 @@ A guided technician toolkit for DARKSTAR SYSTEMS.
 
 > **Source edition:** this repository shares original automation and documentation. It is not a ready-to-run USB image. Read the [setup boundaries](docs/setup.md) before using the source.
 
-[Explore](#explore) · [Capabilities](#capabilities-at-a-glance) · [Technician flow](#technician-flow) · [Interface](#installed-interface) · [Validation](#validation-status) · [Source boundary](#public-source-boundary)
+[DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) · [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [Explore](#explore) · [Capabilities](#capabilities-at-a-glance) · [Technician flow](#technician-flow) · [Interface](#installed-interface) · [Validation](#validation-status) · [Source boundary](#public-source-boundary)
 
 ---
 
@@ -48,7 +48,7 @@ The project combines **28 original PowerShell source files**, active menus, sepa
 | Documentation | 18 sections, 27 workflows, 62 tool/function entries | Vendor tools obtained separately |
 | Release safety | Identity/version guards, verified backups and integrity checks | Physical acceptance remains explicit |
 
-## Our custom tools and automation
+## Project-authored tools and automation
 
 - Managed laptop, battery, driver and six network collectors; automated and guided technician sessions.
 - Security/enterprise collection, filtered events and BitLocker status/protector-ID diagnostics without recording recovery passwords.
@@ -80,6 +80,8 @@ Repair and cleanup actions retain their authorization, preview and confirmation 
 Centered title and emblem, aligned menu options and familiar CMD navigation. This is an actual screenshot from the project USB, not a generated interface mock-up.
 
 ## Validation status
+
+Historical installed-release evidence is dated October 13, 2026. The December repository review is documentary/static only; it does not establish current physical USB acceptance. See [audit findings and validation limits](docs/validation.md).
 
 | Evidence layer | Recorded status |
 |---|---|
@@ -128,4 +130,4 @@ The menu image above is an actual user-provided screenshot of the installed USB.
 
 **Project references:** [Architecture](docs/architecture.md) · [Setup](docs/setup.md) · [Validation](docs/validation.md) · [Third-party attribution](THIRD_PARTY.md) · [MIT license](LICENSE)
 
-**Related project:** [COC USB #2 — DFIR and incident response](https://github.com/scott-renny/darkstar-usb-02). USB #1 focuses on technician support, troubleshooting and recovery workflows.
+**Related project:** [DARKSTAR-USB-02 — DFIR and incident response](https://github.com/scott-renny/darkstar-usb-02). DARKSTAR-USB-01 focuses on technician support, troubleshooting and recovery workflows.
