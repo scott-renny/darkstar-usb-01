@@ -2,10 +2,10 @@
 
 <img src="docs/images/coc-ucu-emblem.svg" width="88" alt="COC shield and circuit emblem">
 
-# COC USB #1
+# DARKSTAR-USB-01
 ### IT Support · Offline Troubleshooting · Recovery Workflows
 
-A guided technician toolkit for my personal Cybersecurity Operations Center.
+A guided technician toolkit for DARKSTAR SYSTEMS.
 
 [![Source edition](https://img.shields.io/badge/edition-public_source-22d3ee?style=flat-square)](docs/setup.md)
 [![Project USB](https://img.shields.io/badge/project_USB-installed-2563eb?style=flat-square)](docs/validation.md)
@@ -24,6 +24,8 @@ A guided technician toolkit for my personal Cybersecurity Operations Center.
 
 </div>
 
+> Formerly COC USB #1. Repository identity updated; installed release, historical screenshots, internal paths and device guards remain unchanged.
+
 > **Source edition:** this repository shares original automation and documentation. It is not a ready-to-run USB image. Read the [setup boundaries](docs/setup.md) before using the source.
 
 [Explore](#explore) · [Capabilities](#capabilities-at-a-glance) · [Technician flow](#technician-flow) · [Interface](#installed-interface) · [Validation](#validation-status) · [Source boundary](#public-source-boundary)
@@ -31,7 +33,7 @@ A guided technician toolkit for my personal Cybersecurity Operations Center.
 ---
 
 
-A portable Windows support toolkit built for my personal Cybersecurity Operations Center. It turns an existing Ventoy USB into a guided workflow: inspect the problem, collect evidence, choose an authorized action, record the result and preserve recovery options.
+A portable Windows support toolkit built for DARKSTAR SYSTEMS. It turns an existing Ventoy USB into a guided workflow: inspect the problem, collect evidence, choose an authorized action, record the result and preserve recovery options.
 
 The project combines **28 original PowerShell source files**, active menus, separately installed vendor tools and a **complete searchable offline playbook**. GitHub shares the engineering work without distributing a ready-made USB image.
 
@@ -126,4 +128,4 @@ The menu image above is an actual user-provided screenshot of the installed USB.
 
 **Project references:** [Architecture](docs/architecture.md) · [Setup](docs/setup.md) · [Validation](docs/validation.md) · [Third-party attribution](THIRD_PARTY.md) · [MIT license](LICENSE)
 
-**Related project:** [COC USB #2 — DFIR and incident response](https://github.com/scott-renny/coc-usb-dfir-toolkit). USB #1 focuses on technician support, troubleshooting and recovery workflows.
+**Related project:** [COC USB #2 — DFIR and incident response](https://github.com/scott-renny/darkstar-usb-02). USB #1 focuses on technician support, troubleshooting and recovery workflows.
