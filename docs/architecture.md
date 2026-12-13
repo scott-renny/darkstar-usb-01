@@ -1,4 +1,4 @@
-# Architecture
+# DARKSTAR-USB-01 architecture
 
 The CMD menu routes to project-authored scripts and separately obtained vendor tools. Functional extensions cover diagnostics, repair guidance, migration, cases, cleanup and integrity. COC-Run-Collector coordinates established collectors through a guarded output context.
 
@@ -9,3 +9,5 @@ The playbook maps symptoms to procedures/tools with offline search, navigation, 
 Vendor assets, ISOs, reports and driver backups stay separate from source. Tests use disposable files; servicing/boot/migration acceptance is recorded separately.
 
 ![Generated architecture diagram](images/coc-architecture.png)
+
+The public DARKSTAR identity does not rename installed COC runtime paths or device guards. Report completion hashes describe collected artifacts, not successful target repair. See [validation findings](validation.md).
