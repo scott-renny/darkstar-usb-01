@@ -130,4 +130,6 @@ The menu image above is an actual user-provided screenshot of the installed USB.
 
 **Project references:** [Architecture](docs/architecture.md) · [Setup](docs/setup.md) · [Validation](docs/validation.md) · [Third-party attribution](THIRD_PARTY.md) · [MIT license](LICENSE)
 
+Lab definitions, procedures, scoped validation and sanitized lab evidence are maintained in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md#infrastructure-and-platform); this repository retains toolkit implementation, historical release records and operational validation.
+
 **Related project:** [DARKSTAR-USB-02 — DFIR and incident response](https://github.com/scott-renny/darkstar-usb-02). DARKSTAR-USB-01 focuses on technician support, troubleshooting and recovery workflows.
